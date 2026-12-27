@@ -8,3 +8,10 @@ if len(a) != 3 or len(b) != 3:
 else:
     a.sort()
     b.sort()
+
+    can_fit = all(b[i] <= a[i] for i in range(3))
+
+    if can_fit:
+        print("Коробка помещается в чемодан — можно сэкономить на оплате.")
+    else:
+        print("Коробка не помещается в чемодан — сэкономить не получится.")
